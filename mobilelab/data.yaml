@@ -1,0 +1,6 @@
+schema_version: 1
+resources:
+  family_drills:
+    path: /api/family-drills
+    id: id
+    seed: seeds/drills.json

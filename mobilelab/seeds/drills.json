@@ -1,0 +1,16 @@
+[
+  {
+    "id": "demo-salida-ordenada",
+    "title": "Salida ordenada de casa",
+    "hazard": "Sismo (demostración)",
+    "meetingPoint": "Parque de la esquina (dato sintético)",
+    "route": "Puerta principal y vereda despejada (dato sintético)",
+    "scheduledFor": "2026-12-07T10:00:00.000",
+    "status": "planned",
+    "roles": [
+      {"id": "demo-role-1", "person": "Alex (demo)", "task": "Llevar la mochila de práctica", "done": false},
+      {"id": "demo-role-2", "person": "Sam (demo)", "task": "Verificar que la ruta esté libre", "done": false}
+    ],
+    "result": null
+  }
+]
